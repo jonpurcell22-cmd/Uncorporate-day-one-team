@@ -1,0 +1,287 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: Letter; margin: 0.7in 0.8in 0.65in; }
+* { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+* { box-sizing: border-box; }
+html, body { background:#111111; margin:0; }
+body { color:#FFFFFF; font-family: Inter, system-ui, sans-serif; font-size:11.5pt; line-height:1.55; }
+.page { padding: 0; }
+.cover { height: 9.6in; padding: 0.3in 0; display:flex; flex-direction:column; justify-content:space-between; page-break-after: always; }
+.brand { font-weight:800; font-size:12pt; letter-spacing:2.5px; text-transform:uppercase; color:#E8FF47; }
+.cover h1 { font-size:54pt; font-weight:800; letter-spacing:-2px; line-height:1.02; margin:0 0 18px; }
+.cover .sub { font-size:18pt; color:#C7C7C7; font-weight:500; }
+.cover .foot { color:#A3A3A3; font-size:10.5pt; }
+.cover .bar { width:90px; height:6px; background:#E8FF47; border-radius:3px; margin-bottom:28px; }
+.label { font-size:9.5pt; font-weight:800; letter-spacing:2px; text-transform:uppercase; color:#E8FF47; margin-top:30px; }
+h2 { font-size:22pt; font-weight:800; letter-spacing:-0.6px; line-height:1.15; margin:4px 0 12px; display:none; }
+.label + h2 { display:block; }
+.label { break-after: avoid; } h2 { break-after: avoid; }
+p { color:#C7C7C7; margin:0 0 10px; }
+strong { color:#FFFFFF; }
+ul, ol { color:#C7C7C7; padding-left:20px; margin:0 0 12px; }
+li { margin-bottom:6px; }
+ol li::marker { color:#E8FF47; font-weight:800; }
+ul li::marker { color:#E8FF47; }
+table { width:100%; border-collapse:separate; border-spacing:0; margin:8px 0 16px; font-size:9.5pt; background:#1A1A1A; border:1px solid #2A2A2A; border-radius:12px; overflow:hidden; }
+th { text-align:left; color:#E8FF47; font-weight:700; font-size:8.5pt; letter-spacing:1px; text-transform:uppercase; padding:9px 10px; border-bottom:1px solid #2A2A2A; }
+td { padding:9px 10px; vertical-align:top; color:#C7C7C7; border-bottom:1px solid #2A2A2A; line-height:1.4; }
+tr:last-child td { border-bottom:none; }
+td:first-child { color:#FFFFFF; font-weight:700; white-space:nowrap; }
+tr { break-inside: avoid; }
+.qa { background:#1A1A1A; border:1px solid #2A2A2A; border-radius:12px; padding:12px 16px; margin:0 0 10px; break-inside:avoid; }
+.qa .q { font-weight:700; color:#FFFFFF; margin-bottom:4px; }
+.qa .a { color:#C7C7C7; }
+.addr { border:1px solid #E8FF47; border-radius:10px; padding:2px 8px; color:#E8FF47; font-weight:700; white-space:nowrap; }
+.say { color:#FFFFFF; font-weight:600; }
+</style></head><body>
+<div class="cover"><div class="brand">Uncorporate</div>
+<div><div class="bar"></div><h1>Your Day One Team</h1><div class="sub">Setup and user guide</div></div>
+<div class="foot">getuncorporate.com &nbsp;&nbsp;|&nbsp;&nbsp; Questions: jon@getuncorporate.com</div></div>
+<div class="page"><p>Your Day One Team is a set of AI employees that run parts of your new business on a schedule. Your Chief of Staff briefs you every morning, your Proposal Writer turns sales calls into proposals the same evening, and your Invoicing Assistant drafts your payment reminders. There are 13 employees in all, plus a set of essential skills they share.</p>
+<p>Two things are always true. Everything your team creates is saved in your own Google Drive, private to you. And nothing goes to a client, prospect or anyone else without you: emails are saved as drafts for you to review and send, and LinkedIn messages are written for you to send yourself.</p>
+<div class="label">Before you start</div><h2>Before you start</h2>
+<ul>
+<li>A paid Claude plan. Pro is enough to start. Scheduled employees need a paid plan.</li>
+<li>A Google account for your business with Gmail, Google Calendar and Google Drive.</li>
+<li>Fathom recording your calls (the free plan works). Five employees read your calls.</li>
+<li>About 30 minutes for setup.</li>
+</ul>
+<div class="label">Install (5 minutes)</div><h2>Install (5 minutes)</h2>
+<ol>
+<li>Open Claude at claude.ai or in the desktop app. Go to Settings, then Capabilities, and turn on "Code execution and file creation".</li>
+<li>In the left sidebar, open Customize (it may say Plugins). Go to Plugins, click Add, then Add marketplace.</li>
+<li>Paste this address and confirm: <span class="addr">jonpurcell22-cmd/uncorporate-day-one-team</span></li>
+<li>Turn on Sync automatically if you see it, then add Uncorporate Day One Team. From now on, improvements arrive on their own.</li>
+<li>In Customize, open Connectors and connect Gmail, Google Calendar, Google Drive and Fathom. Sign in with your business accounts.</li>
+</ol>
+<div class="label">Set up your team (15 minutes)</div><h2>Set up your team (15 minutes)</h2>
+<p>Start a new chat in Claude and type: <span class="say">set up my team</span></p>
+<p>Claude interviews you for about 15 minutes. It builds your Business Profile, the one document every employee reads before it works, learns how you write from a few samples you paste in, and sets your brand colors and fonts so your proposals, invoices and posts look like your business. The fastest way is to paste your LinkedIn About section and your offer worksheet when it asks. You can skip anything you don't know yet and fill it in later.</p>
+<p>When setup finishes, it introduces your team and hires your first employee, your Chief of Staff.</p>
+<div class="label">Hire your team, one or two at a time</div><h2>Hire your team, one or two at a time</h2>
+<p>Every scheduled run uses some of your Claude usage, so hire employees as you need them rather than all at once. This plan follows the program.</p>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>Hire</th>
+<th>Why now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Week 1</td>
+<td>Chief of Staff, Offer Strategist</td>
+<td>Get organized and shape your offer</td>
+</tr>
+<tr>
+<td>Week 2</td>
+<td>Ideal Client Researcher</td>
+<td>Turn "who would buy this" into real names</td>
+</tr>
+<tr>
+<td>Week 3</td>
+<td>Outreach Specialist, Pipeline Manager, Call Prep Assistant</td>
+<td>Start conversations and track them</td>
+</tr>
+<tr>
+<td>Week 4</td>
+<td>Chief Marketing Officer, Content Writer</td>
+<td>Show up where your buyers are</td>
+</tr>
+<tr>
+<td>Week 5 and on</td>
+<td>Follow-Up Assistant, Proposal Writer</td>
+<td>Turn calls into proposals</td>
+</tr>
+<tr>
+<td>First client</td>
+<td>Onboarding Assistant, Invoicing Assistant</td>
+<td>Start strong and get paid</td>
+</tr>
+<tr>
+<td>First win</td>
+<td>Case Study Writer</td>
+<td>Turn results into proof</td>
+</tr>
+</tbody>
+</table>
+<p>To hire any employee, type "hire my" and its name, for example: hire my Proposal Writer. It asks a few questions, does its job once so you see real output, and sets its own schedule.</p>
+<div class="label">Meet your employees</div><h2>Meet your employees</h2>
+<table>
+<thead>
+<tr>
+<th>Employee</th>
+<th>What it does for you</th>
+<th>When it works</th>
+<th>Ask it anytime</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chief of Staff</td>
+<td>Morning brief: your meetings, emails that need you (with replies drafted), who you're waiting on, today's focus. Evening: sorts your inbox. Friday: week in review.</td>
+<td>Weekdays, morning and evening</td>
+<td>brief me / sort my inbox / log a win: ...</td>
+</tr>
+<tr>
+<td>Offer Strategist</td>
+<td>Helps you build your offer, then once a month reads your sales calls and tells you why people said yes or no and what to change.</td>
+<td>First Monday of the month</td>
+<td>review my offer / help me price this</td>
+</tr>
+<tr>
+<td>Ideal Client Researcher</td>
+<td>Sharpens who you sell to, then adds a batch of named companies and buyers who fit to your Prospects sheet, each with a source.</td>
+<td>Mondays</td>
+<td>find me prospects in ...</td>
+</tr>
+<tr>
+<td>Outreach Specialist</td>
+<td>Finds a real reason to reach out to each prospect and writes a LinkedIn connection request and first message in your voice for you to send.</td>
+<td>Weekday nights</td>
+<td>draft a connection request to ... / edit this message</td>
+</tr>
+<tr>
+<td>Pipeline Manager</td>
+<td>Keeps your Pipeline sheet current from your calendar, calls and email, and tells you who to chase.</td>
+<td>Weekday nights, Friday summary</td>
+<td>where do my deals stand / mark ... as won</td>
+</tr>
+<tr>
+<td>Call Prep Assistant</td>
+<td>Researches everyone on tomorrow's calls and saves a one-page prep with talking points and a goal.</td>
+<td>Weekday afternoons</td>
+<td>prep me for my call with ...</td>
+</tr>
+<tr>
+<td>Chief Marketing Officer</td>
+<td>Reviews last week and what buyers said on calls, then plans this week's content and suggests one new growth idea.</td>
+<td>Mondays</td>
+<td>what should I post this week</td>
+</tr>
+<tr>
+<td>Content Writer</td>
+<td>Writes LinkedIn posts, Instagram Reels and carousels, newsletters and Facebook posts in your voice. Asks which channel each time you ask directly.</td>
+<td>Tuesdays (or daily)</td>
+<td>write a post / write a Reel script / write my newsletter</td>
+</tr>
+<tr>
+<td>Follow-Up Assistant</td>
+<td>Drafts a recap email with next steps after every external call, and a nudge for anyone who's gone quiet.</td>
+<td>Weekday evenings</td>
+<td>draft a follow-up to ... / who's gone quiet</td>
+</tr>
+<tr>
+<td>Proposal Writer</td>
+<td>Turns sales calls into a branded proposal in the buyer's own words, with a cover email ready to send.</td>
+<td>Weekday evenings</td>
+<td>write a proposal for ...</td>
+</tr>
+<tr>
+<td>Onboarding Assistant</td>
+<td>When you sign a client: sets up their folder and kickoff doc, drafts the welcome email, and flags the first invoice.</td>
+<td>Weekday mornings</td>
+<td>onboard ...</td>
+</tr>
+<tr>
+<td>Invoicing Assistant</td>
+<td>Prepares invoices, spots payments, tracks what's owed, and drafts polite reminders.</td>
+<td>Mondays</td>
+<td>invoice ... / who owes me money</td>
+</tr>
+<tr>
+<td>Case Study Writer</td>
+<td>Turns finished work and wins into a case study and a LinkedIn post, with a permission request for your client.</td>
+<td>Fridays</td>
+<td>write a case study about ...</td>
+</tr>
+</tbody>
+</table>
+<div class="label">Essential skills</div><h2>Essential skills</h2>
+<p>There's nothing to install or turn on here. Setup takes care of your profile, voice and brand, and the rest are always on: your employees use them automatically, and you can use them yourself anytime.</p>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>What it does</th>
+<th>Say</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Set up my team</td>
+<td>Builds or refreshes your Business Profile</td>
+<td>set up my team</td>
+</tr>
+<tr>
+<td>Business Profile</td>
+<td>Keeps your profile current</td>
+<td>update my profile: ...</td>
+</tr>
+<tr>
+<td>Voice Editor</td>
+<td>Makes anything sound like you wrote it</td>
+<td>make this sound like me</td>
+</tr>
+<tr>
+<td>Brand Kit</td>
+<td>Sets your colors, fonts and look, and applies them</td>
+<td>set up my brand</td>
+</tr>
+<tr>
+<td>Offer Builder</td>
+<td>Offer, pricing and guarantee frameworks</td>
+<td>help me with my offer</td>
+</tr>
+<tr>
+<td>Outreach Rules</td>
+<td>Writes and reviews outreach messages</td>
+<td>is this too salesy?</td>
+</tr>
+<tr>
+<td>Proposal Builder</td>
+<td>Builds a proposal from a call or notes</td>
+<td>build a proposal for ...</td>
+</tr>
+<tr>
+<td>Researcher</td>
+<td>Researches a person or company, with sources</td>
+<td>research ...</td>
+</tr>
+<tr>
+<td>Team Handbook</td>
+<td>Shows your team and who to hire next</td>
+<td>show my team</td>
+</tr>
+<tr>
+<td>Help Desk</td>
+<td>Tests your setup and fixes problems</td>
+<td>help desk</td>
+</tr>
+</tbody>
+</table>
+<div class="label">Where your team keeps things</div><h2>Where your team keeps things</h2>
+<p>Everything lives in one Google Drive folder called My AI Team: your Business Profile and Wins Journal, the Prospects, Pipeline and Invoices sheets, and folders for Call Prep, Proposals, Clients, Content Drafts, Case Studies and Reports. You can open and edit anything there by hand. Your team reads the latest version before it changes anything.</p>
+<div class="label">Everyday commands</div><h2>Everyday commands</h2>
+<ul>
+<li>pause my [employee] / change my [employee]'s schedule</li>
+<li>change my brief: [what you want more or less of]</li>
+<li>update my profile: [what changed]</li>
+<li>show my team</li>
+<li>help desk</li>
+</ul>
+<div class="label">FAQ and troubleshooting</div><h2>FAQ and troubleshooting</h2>
+<div class="qa"><div class="q">Will my team send emails or post for me?</div><div class="a">No. Emails are saved as Gmail drafts, LinkedIn messages go into your Prospects sheet, and posts go into Content Drafts. You review and send everything yourself. The only email your team sends is a report to your own address, and only if you ask for it.</div></div>
+<div class="qa"><div class="q">Who can see my information?</div><div class="a">You. Your profile, trackers and drafts live in your own Google Drive. Your coach can't see them unless you share them.</div></div>
+<div class="qa"><div class="q">How do updates work?</div><div class="a">Automatically. When your coach improves an employee, the new version reaches your account on its own. The next morning your Chief of Staff tells you what changed. If you ever installed the team from a file instead of the address above, remove that copy and add the marketplace.</div></div>
+<div class="qa"><div class="q">My Claude usage runs out.</div><div class="a">Every scheduled run uses some of your usage. Hire employees as the plan above suggests, pause the ones you're not using yet (say "pause my" and its name), and move daily employees to weekly. If you're using the whole team every day, a higher Claude plan may be worth it.</div></div>
+<div class="qa"><div class="q">An employee didn't run, or a report never came.</div><div class="a">Say "help desk". It tests your connections and schedules and walks you through the fix. You can also click Scheduled in Claude's left sidebar to see every run and its result.</div></div>
+<div class="qa"><div class="q">It says Gmail, Calendar, Drive or Fathom isn't connected.</div><div class="a">In Claude, open Customize, then Connectors, and click Connect or Reconnect next to it. Connections sometimes expire; reconnecting takes a minute.</div></div>
+<div class="qa"><div class="q">Do I need Fathom?</div><div class="a">Only for the employees that read your calls: Proposal Writer, Follow-Up Assistant, Call Prep Assistant, Offer Strategist and Chief Marketing Officer. Everything else works without it.</div></div>
+<div class="qa"><div class="q">I use Outlook or Microsoft 365.</div><div class="a">This version is built for Gmail, Google Calendar and Google Drive. Talk to your coach before you install.</div></div>
+<div class="qa"><div class="q">Why do I sometimes see two copies of a doc or sheet?</div><div class="a">Your team updates a file by writing a fresh copy and moving the old one to the trash. If Google Drive kept the old one, delete it. Your team always uses the newest.</div></div>
+<div class="qa"><div class="q">Something it wrote is wrong or doesn't sound like me.</div><div class="a">Tell it what to change, for example "change my Content Writer: shorter posts". It remembers your preference. For your voice, add two or three things you've written to your Business Profile.</div></div>
+<div class="qa"><div class="q">Can it see my bank account or take payments?</div><div class="a">No. Your team never takes payments, enters passwords or handles bank details. The Invoicing Assistant prepares invoices and reminders; you send them and collect payment your usual way.</div></div>
+<div class="qa"><div class="q">Can I use it on my phone?</div><div class="a">Yes. Your scheduled employees run in the cloud even when your computer is off, and their reports show up in the Claude app under Scheduled.</div></div>
+<div class="label">Getting help</div><h2>Getting help</h2>
+<p>Say "help desk" in Claude first. If it can't fix the problem, it writes a message for you to send to your coach at jon@getuncorporate.com.</p></div></body></html>

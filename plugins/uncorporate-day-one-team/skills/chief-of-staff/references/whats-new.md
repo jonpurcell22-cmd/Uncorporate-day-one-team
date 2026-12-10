@@ -2,6 +2,10 @@
 
 The newest version is always first. The Chief of Staff reads the top entry and, the first time it sees a new version, adds one line about it to the top of your brief.
 
+## 0.3.1
+
+Setup now sets your brand too, so proposals, invoices and posts look like your business from day one. Already set up? Say "set up my brand" to add yours.
+
 ## 0.3.0
 
 Your full team is here: 12 new employees join your Chief of Staff, from a Proposal Writer that turns sales calls into proposals the same day to an Invoicing Assistant that drafts your payment reminders. Say "show my team" to meet them and see who to hire next.

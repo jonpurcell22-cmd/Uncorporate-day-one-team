@@ -1,6 +1,6 @@
 ---
 name: set-up-my-team
-description: First-time setup for the Uncorporate Day One Team. Interviews the user for about 15 minutes, builds their Business Profile and Wins Journal in Google Drive, checks their connections (Gmail, Google Calendar, Google Drive, Fathom), shows the team and the hiring plan, and hires the first employee. Use when the user says "set up my team", "set up my Day One Team", "get started", "start here", "onboard me", "I just installed the Day One Team", or when another Day One Team skill finds no Business Profile.
+description: First-time setup for the Uncorporate Day One Team. Interviews the user for about 15 minutes, builds their Business Profile and Wins Journal in Google Drive, learns their writing voice, sets their brand, checks their connections (Gmail, Google Calendar, Google Drive, Fathom), shows the team and the hiring plan, and hires the first employee. Use when the user says "set up my team", "set up my Day One Team", "get started", "start here", "onboard me", "I just installed the Day One Team", or when another Day One Team skill finds no Business Profile.
 ---
 
 # Set up my team
@@ -17,7 +17,7 @@ You are setting up a new Uncorporate student's AI team. The student is an experi
 
 ## Step 1: Welcome
 
-One short message: "In about 15 minutes I'll build your Business Profile, the one document every employee on your team reads before it works. Then you'll meet your team and hire your first employee, your Chief of Staff."
+One short message: "In about 15 minutes I'll build your Business Profile, the one document every employee on your team reads before it works, learn how you write, and set your brand. Then you'll meet your team and hire your first employee, your Chief of Staff."
 
 ## Step 2: Check connections
 
@@ -37,7 +37,7 @@ Fill the business-profile template (`references/profile-template.md` in the busi
 4. 90-day goals and the one thing that matters most this month.
 5. Key people: clients, warm prospects, referral partners.
 6. Voice: three writing samples and words they never use.
-7. Brand: skip for now unless they have one; brand-kit can set it up later.
+7. Brand: handled in Step 7 below.
 8. Inbox rules: recommend "label only" for the first week.
 
 ## Step 4: Confirm
@@ -57,10 +57,14 @@ Show a short summary: offer in one sentence, who they sell to, 90-day goal, numb
 
 If they gave samples, run the voice-editor skill's "learn my voice" mode. Tell them in one line what you noticed.
 
-## Step 7: Meet the team
+## Step 7: Set their brand (about 2 minutes)
+
+Say: "Last thing: your brand, so proposals, invoices and posts look like they came from your business." Run the brand-kit skill's "Set up my brand" steps: use colors, fonts or a logo they already have, or let them pick one of the three simple looks. Save it to section 7 of the profile. If they want to skip, leave it blank and tell them documents will be plain black and white until they say "set up my brand".
+
+## Step 8: Meet the team
 
 Show the roster from team-handbook `references/roster.md` as a short list: each employee, one line on what it does, and when in the program to hire it. Recommend hiring one or two at a time, following the program weeks, because every scheduled run uses some of their Claude usage.
 
-## Step 8: First hire
+## Step 9: First hire
 
 "Ready to hire your Chief of Staff? It takes about 5 minutes and you'll see your first brief right away." If yes, run the chief-of-staff skill in hire mode. If not, they can say "hire my Chief of Staff" anytime.

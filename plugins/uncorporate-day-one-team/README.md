@@ -1,4 +1,4 @@
-# Uncorporate Day One Team (v0.3.0)
+# Uncorporate Day One Team (v0.3.1)
 
 Thirteen AI employees that run parts of your new business on a schedule, plus the essential skills they share. Employees draft and report; they never send anything to clients or prospects for you.
 

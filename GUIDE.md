@@ -25,7 +25,7 @@ Two things are always true. Everything your team creates is saved in your own Go
 
 Start a new chat in Claude and type: set up my team
 
-Claude interviews you for about 15 minutes and builds your Business Profile, the one document every employee reads before it works. The fastest way is to paste your LinkedIn About section and your offer worksheet when it asks. You can skip anything you don't know yet and fill it in later.
+Claude interviews you for about 15 minutes. It builds your Business Profile, the one document every employee reads before it works, learns how you write from a few samples you paste in, and sets your brand colors and fonts so your proposals, invoices and posts look like your business. The fastest way is to paste your LinkedIn About section and your offer worksheet when it asks. You can skip anything you don't know yet and fill it in later.
 
 When setup finishes, it introduces your team and hires your first employee, your Chief of Staff.
 
@@ -65,7 +65,7 @@ To hire any employee, type "hire my" and its name, for example: hire my Proposal
 
 ## Essential skills
 
-Your employees use these, and so can you, anytime.
+There's nothing to install or turn on here. Setup takes care of your profile, voice and brand, and the rest are always on: your employees use them automatically, and you can use them yourself anytime.
 
 | Skill | What it does | Say |
 |---|---|---|
