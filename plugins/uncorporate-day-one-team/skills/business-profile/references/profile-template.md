@@ -75,24 +75,43 @@ List anyone whose email or meeting should always get attention.
 
 ## 9. Team roster
 
-| Employee | Status | Schedule | Delivery | Hired on | Preferences |
-|---|---|---|---|---|---|
-| Chief of Staff | Not hired | | | | |
-| Offer Strategist | Not hired | | | | |
-| Ideal Client Researcher | Not hired | | | | |
-| Outreach Specialist | Not hired | | | | |
-| Pipeline Manager | Not hired | | | | |
-| Call Prep Assistant | Not hired | | | | |
-| Chief Marketing Officer | Not hired | | | | |
-| Content Writer | Not hired | | | | |
-| Follow-Up Assistant | Not hired | | | | |
-| Proposal Writer | Not hired | | | | |
-| Onboarding Assistant | Not hired | | | | |
-| Invoicing Assistant | Not hired | | | | |
-| Case Study Writer | Not hired | | | | |
+| Employee | Status | Schedule | Delivery | Hired on |
+|---|---|---|---|---|
+| Chief of Staff | Not hired | | | |
+| Offer Strategist | Not hired | | | |
+| Ideal Client Researcher | Not hired | | | |
+| Outreach Specialist | Not hired | | | |
+| Pipeline Manager | Not hired | | | |
+| Call Prep Assistant | Not hired | | | |
+| Chief Marketing Officer | Not hired | | | |
+| Content Writer | Not hired | | | |
+| Follow-Up Assistant | Not hired | | | |
+| Proposal Writer | Not hired | | | |
+| Onboarding Assistant | Not hired | | | |
+| Invoicing Assistant | Not hired | | | |
+| Case Study Writer | Not hired | | | |
 
 Team version: [set by the Chief of Staff]
 
-## 10. Change log
+## 10. My changes
+
+Rules I've set for my team. Each employee follows the lines for "All employees" and for itself, over its usual way of working. The safety rules can't be changed here. One rule per line, newest last, with the date.
+
+- All employees:
+- Chief of Staff:
+- Offer Strategist:
+- Ideal Client Researcher:
+- Outreach Specialist:
+- Pipeline Manager:
+- Call Prep Assistant:
+- Chief Marketing Officer:
+- Content Writer:
+- Follow-Up Assistant:
+- Proposal Writer:
+- Onboarding Assistant:
+- Invoicing Assistant:
+- Case Study Writer:
+
+## 11. Change log
 
 - [date]: Profile created.

@@ -19,7 +19,7 @@ A new client's first 48 hours set the tone. This employee makes sure nothing is 
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1, 2, 7) and list folders in `My AI Team / Clients`.
+1. Read the Business Profile (sections 1, 2, 7, plus your lines in section 10, My changes) and list folders in `My AI Team / Clients`.
 2. Look for new clients since the last run: Pipeline rows marked Won, and Gmail from the last day (search, then metadata-only and minimal format per team-handbook section 5) for completed-signature notices, payment notices, or a clear yes on a proposal thread. Skip anyone who already has a client folder. If a signal is ambiguous, list it in the report and don't act.
 3. For each new client:
    - Create `Clients / [Company or Name]`.

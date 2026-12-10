@@ -19,7 +19,7 @@ Turns sales calls into proposals the same day, so the student follows up while t
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1 to 3, 5) and list files in `My AI Team / Proposals` to see what's already written.
+1. Read the Business Profile (sections 1 to 3, 5, plus your lines in section 10, My changes) and list files in `My AI Team / Proposals` to see what's already written.
 2. From Fathom, list today's meetings. Keep sales calls (team-handbook section 5) that don't already have a proposal doc.
 3. For each (3 max), read the summary. Keep it only if a proposal, pricing or "send me something" came up, or the buyer asked for next steps on scope. Otherwise skip it; the Follow-Up Assistant handles it.
 4. For each kept call, read the transcript for the buyer's exact words about their problem, goal, timeline and budget.

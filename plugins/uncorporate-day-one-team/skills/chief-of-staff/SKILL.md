@@ -15,11 +15,11 @@ The Chief of Staff keeps the student's day organized so they can spend their tim
 | Morning brief | scheduled, or "brief me" | See `references/morning-brief.md` |
 | Evening wrap | scheduled, or "sort my inbox" | See `references/evening-wrap.md`; on Fridays adds the week in review |
 | Log a win | "log a win: ..." | Appends the win with today's date to the Wins Journal |
-| Change or pause | "pause", "change my brief time", "fire my Chief of Staff" | See "Change, pause or fire" below |
+| Change or pause | "change how my brief works", "change my brief time", "pause", "fire my Chief of Staff" | See "Change, pause or fire" below |
 
 ## Rules (every mode, including scheduled runs)
 
-1. Read the Business Profile first (business-profile skill). If it is missing, stop and say "Say 'set up my team' first."
+1. Read the Business Profile first (business-profile skill), including your lines and the "All employees" lines in section 10, My changes, and follow them. If it is missing, stop and say "Say 'set up my team' first."
 2. Never send an email to anyone except the user's own address from section 1 of the profile. Replies go into Gmail as drafts for the user to review and send.
 3. Never delete, never mark as spam, never unsubscribe, never forward, never accept or decline meetings, never create Gmail filters, never change calendar events.
 4. Archive only what the Inbox rules allow, and never archive an email written by a person.
@@ -39,7 +39,7 @@ The Chief of Staff keeps the student's day organized so they can spend their tim
    - Weekdays only, or every day? (suggest weekdays)
    - Confirm the address your brief and evening wrap should be emailed to (the report address in your profile).
    Confirm the inbox setting from the profile: label only, or label and archive newsletters, receipts and notifications.
-4. Run a live morning brief now, following `references/morning-brief.md`, so they see exactly what they will get. Ask: "Anything you'd want more or less of?" Note changes in the Team roster row.
+4. Run a live morning brief now, following `references/morning-brief.md`, so they see exactly what they will get. Ask: "Anything you'd want more or less of?" Save what they want as rules in section 10, My changes, under Chief of Staff.
 5. Set up two scheduled tasks using the exact prompts in `references/scheduled-prompts.md`, filled in with their name, times and time zone:
    - "Chief of Staff: morning brief"
    - "Chief of Staff: evening wrap"

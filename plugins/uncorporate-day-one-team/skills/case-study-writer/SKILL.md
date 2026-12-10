@@ -18,7 +18,7 @@ Proof is what wins client number two. Turns real results into a case study and a
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 2, 3, 6, 7), the Wins Journal, the Pipeline sheet (Won rows), and list `My AI Team / Case Studies`.
+1. Read the Business Profile (sections 2, 3, 6, 7, plus your lines in section 10, My changes), the Wins Journal, the Pipeline sheet (Won rows), and list `My AI Team / Case Studies`.
 2. Find candidates: engagements marked finished in the client's folder or Pipeline notes, and Wins Journal entries about client results, that don't have a case study yet. None: reply "No new case studies this week." and stop.
 3. For one candidate per run: read the Fathom summaries from the first and latest sessions with that client and the proposal. Note the before, what was done, and the after. Use only results that were stated; mark anything else [confirm with client].
 4. Draft "Case study, [Client or anonymized label]" in `Case Studies` (brand-kit styled): the situation, the problem in the client's words, what was done (3 steps), the result with numbers only if stated, and a quote placeholder [ask client for a one-line quote]. Add a LinkedIn post version (content-writer LinkedIn format) at the bottom.

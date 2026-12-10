@@ -30,7 +30,11 @@ Report a short checklist with a check or an X per item.
 | Runs stop partway through the week | You've likely hit your Claude usage limit. Each scheduled run uses some of it. Pause employees you're not using yet ("pause my [employee]"), move daily ones to weekly, and follow the hiring plan rather than hiring everyone at once. |
 | Reports never arrive by email | Check spam and mark the first one "Not spam". Make sure the report address in your profile is right ("update my profile"). Reports also appear under Scheduled in Claude. |
 | A tracker or doc looks like it has duplicates | The team writes a fresh copy and trashes the old one each time. If Drive refused to trash an old copy, delete the older one; the team always uses the newest. |
-| An employee's output is wrong or off-tone | Say what you want more or less of, for example "change my Content Writer: shorter posts, no questions as openers". It's saved in your Team roster preferences. Add writing samples to your profile so the Voice Editor sounds more like you. |
+| An employee's output is wrong or off-tone | Say "change how my [employee] works:" and what you want, for example "change how my Content Writer works: shorter posts, no questions as openers". It's saved in section 10 of your Business Profile and starts with the next run. |
+| I want an employee on a different day or time | Say "change my [employee]'s schedule" and the new time. Only the time changes, so it keeps getting updates. |
+| Worried a change or an update will break something | It won't. Your changes live in your Business Profile and your scheduled tasks, and coach updates never touch either. Say "what have I changed?" to see your rules, or "reset my [employee]" to clear them. |
+| An employee seems to follow old instructions after an update | Say "refresh my team". It updates each employee's scheduled task and keeps your times. |
+| I want to edit an employee's instructions myself | The employees are read-only so updates can reach you safely. Use "change how my [employee] works" instead; it does the same job and survives every update. |
 | Wrong email, time zone or prices | Say "update my profile" and fix it, then "change my [employee]'s schedule" if times are off. |
 | Not getting updates from your coach | Customize (or Plugins), Plugins, open the Uncorporate marketplace and click Check for updates. Turn on Sync automatically. If the team was installed from a file, remove that copy and add the marketplace: Add, Add marketplace, paste jonpurcell22-cmd/uncorporate-day-one-team. |
 

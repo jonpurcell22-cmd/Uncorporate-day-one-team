@@ -63,7 +63,7 @@ Say: "Last thing: your brand, so proposals, invoices and posts look like they ca
 
 ## Step 8: Meet the team
 
-Show the roster from team-handbook `references/roster.md` as a short list: each employee, one line on what it does, and when in the program to hire it. Recommend hiring one or two at a time, following the program weeks, because every scheduled run uses some of their Claude usage.
+Show the roster from team-handbook `references/roster.md` as a short list: each employee, one line on what it does, and when in the program to hire it. Recommend hiring one or two at a time, following the program weeks, because every scheduled run uses some of their Claude usage. Add one line: they can change how any employee works or when it runs anytime, just by asking, and nothing they change can break the team or be erased by an update.
 
 ## Step 9: First hire
 

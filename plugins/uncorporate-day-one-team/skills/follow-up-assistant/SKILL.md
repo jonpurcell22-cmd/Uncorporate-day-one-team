@@ -19,7 +19,7 @@ Most lost deals are lost to slow or missing follow-up. This employee makes sure 
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1, 2, 5, 9) and the Pipeline sheet if it exists.
+1. Read the Business Profile (sections 1, 2, 5, 9, plus your lines in section 10, My changes) and the Pipeline sheet if it exists.
 2. From Fathom, list today's meetings with at least one person outside the student's domain. Skip any where a Proposal Writer draft exists in `Proposals` for that person today (the cover email covers it).
 3. For each (3 max), read the summary and action items. Draft a recap in `dm` mode: thank them for one specific thing they said, the two or three agreed next steps with owners and dates, and one clear next action. For a client session, recap decisions and the student's commitments. Save it as a Gmail draft in the existing thread with that person if there is one, otherwise to the attendee email from the calendar invite or Fathom. Never guess an address.
 4. On Wednesdays, also: from the Pipeline sheet (or sent mail if there's no Pipeline), find people the student last emailed more than the quiet-list days ago with no reply, using metadata-only thread checks (team-handbook section 5), 5 max. For each, draft a short nudge that adds something new (outreach-rules follow-up rules), saved as a Gmail draft.

@@ -16,7 +16,7 @@ Tested on a real inbox: search previews do not reliably include the newest messa
 
 ## Gather (keep it lean)
 
-1. Business Profile: name, time zone, working hours, goals, key people, brief email address.
+1. Business Profile: name, time zone, working hours, goals, key people, brief email address, and section 10, My changes (your lines and "All employees"). Follow those rules over anything in this file.
 2. Google Calendar: today's events in their time zone. Skip events the student declined, all-day holds with no attendees, and buffer or focus blocks with no other attendees.
 3. Gmail inbox, last 3 days, summary view, excluding promotions and social tabs. Keep threads where a person (not an automated sender) wrote the last message and either they are in Key people or the snippet asks the student something or needs a decision. These are "Needs a reply". Notifications that clearly need the student to act (a signed agreement, an offer or contract waiting to be accepted, a payment problem) also count; say what action is needed.
 4. Gmail sent mail, 3 to 10 days old, summary view. Keep threads where the student wrote the last message, to a person other than themselves, and the snippet asks a question or for something. These are "Waiting on". Leave out recaps and thank-yous that don't ask for anything.

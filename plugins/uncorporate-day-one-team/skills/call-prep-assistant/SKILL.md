@@ -18,7 +18,7 @@ Walk into every call knowing who's on it, what they care about, and what you wan
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1 to 5) and the Pipeline sheet if it exists.
+1. Read the Business Profile (sections 1 to 5, plus your lines in section 10, My changes) and the Pipeline sheet if it exists.
 2. From Google Calendar, list tomorrow's events (Friday: next Monday's). Keep events with at least one attendee outside the student's domain that the student hasn't declined. Skip ones that already have a prep doc in `My AI Team / Call Prep`. 3 calls max.
 3. For each call:
    - Who: the attendees, using Key people and the Pipeline first, then the researcher skill (company and person, with links).

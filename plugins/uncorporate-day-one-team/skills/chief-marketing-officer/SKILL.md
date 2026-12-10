@@ -20,7 +20,7 @@ Decides what to say and where, so the student never stares at a blank page. Keep
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 2 to 4, 6, 7), the current Content Plan (including the student's Results notes) and last week's docs in `Content Drafts`.
+1. Read the Business Profile (sections 2 to 4, 6, 7, plus your lines in section 10, My changes), the current Content Plan (including the student's Results notes) and last week's docs in `Content Drafts`.
 2. From Fathom, read summaries of last week's sales calls and client sessions (team-handbook section 5): the questions buyers asked, objections, words they used, wins. These are the best topics. Never name a client or prospect in a topic.
 3. Review: what was posted (from the Results notes) and what did best. If there are no results notes, say so in one line.
 4. Plan the week: the agreed number of pieces, spread across the student's channels. For each: channel, format (for example LinkedIn post, Instagram Reel or carousel, newsletter), topic, the angle in one line, a draft hook, the source (a call theme, a win, a belief they hold, a myth in their industry), and whether it ends with a soft call to action. Keep at most one in three pieces asking for anything.

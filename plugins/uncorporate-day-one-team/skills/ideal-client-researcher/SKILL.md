@@ -22,7 +22,7 @@ At hire, create the `Prospects` sheet in `My AI Team` if it's missing.
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 2, 3, 5) and the Prospects sheet in full (to avoid duplicates and excluded companies).
+1. Read the Business Profile (sections 2, 3, 5, plus your lines in section 10, My changes) and the Prospects sheet in full (to avoid duplicates and excluded companies).
 2. Find companies that match section 3 with web search: industry lists, news, associations, job postings that signal the problem, recent funding or leadership changes. Prefer companies with a reason to buy now.
 3. For each company, find the likely buyer by title from public sources (company site team pages, press releases, interviews). Name a person only if a public source shows them in that role; otherwise leave Person blank and note the title to look for. Never guess emails.
 4. Write each as a row: Company, Website, Person, Title, LinkedIn URL if found, Why they fit (one line tied to section 3), Status New, Date added, and a source link in Notes. Up to the weekly number.

@@ -22,7 +22,7 @@ At hire, create the `Invoices` sheet in `My AI Team`.
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1, 2, 7), the Invoices sheet, and "Billing notes" docs in `Clients` folders.
+1. Read the Business Profile (sections 1, 2, 7, plus your lines in section 10, My changes), the Invoices sheet, and "Billing notes" docs in `Clients` folders.
 2. New invoices: for each "Invoice needed" note without a matching Invoices row, and each recurring retainer due this week, prepare the invoice. If they use a payment link or no tool: create a Google Doc invoice in the client's folder (number, date, client, description, amount, terms, due date, payment instructions from the profile; brand-kit styled) and a cover email as a Gmail draft. Remind the student to attach the invoice as a PDF (or share the doc) before sending. If they use an invoicing tool: add a row with Status To send and remind them to create it in the tool. Never invent an amount; leave [amount: confirm] if it isn't in the billing notes or profile.
 3. Payments: search Gmail for the payment notices named at hire since the last run (metadata-only and minimal format). Mark an invoice Paid only when the notice clearly matches the client and amount; otherwise list it as "possible payment, please confirm".
 4. Overdue: anything past its due date and unpaid gets a reminder drafted in `dm` mode. First reminder friendly; a second one 7 or more days later, firmer and still polite. Saved as Gmail drafts in the original invoice thread.

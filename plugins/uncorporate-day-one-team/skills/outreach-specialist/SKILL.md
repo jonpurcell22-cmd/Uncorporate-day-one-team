@@ -19,7 +19,7 @@ Writes outreach that gets replies because it could only have been sent to one pe
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1 to 3, 6) and the Prospects sheet in full.
+1. Read the Business Profile (sections 1 to 3, 6, plus your lines in section 10, My changes) and the Prospects sheet in full.
 2. Pick rows with Status New, warm connections first, up to the daily number (10 max).
 3. For each, use the researcher skill to find a trigger from the last 90 days (outreach-rules "Trigger first"). No trigger found: leave the message blank, set Notes to "No trigger yet", keep Status New, and move on. Never invent one.
 4. Write the connection request (200 characters or fewer, counted) and the first message (400 or fewer) by the outreach-rules, then the voice-editor skill in `dm` mode. Fill Trigger, Trigger source (link), Connection request, First message; set Status to Drafted.

@@ -31,7 +31,7 @@ Always ask first which channel the piece is for (LinkedIn, Instagram, email news
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 2, 3, 6, 7), the Team roster preferences, and this week's Content Plan. If there's no plan, pick topics from the profile and the most common question buyers ask, and say so in the report.
+1. Read the Business Profile (sections 2, 3, 6, 7, plus your lines in section 10, My changes), and this week's Content Plan. If there's no plan, pick topics from the profile and the most common question buyers ask, and say so in the report.
 2. Draft each planned piece for the channels chosen at hire. Run every piece through the voice-editor skill in `content` mode; rewrite until it passes.
 3. Save one Google Doc per run in `My AI Team / Content Drafts`, named "[date] drafts", with each piece labeled by channel and format.
 4. Email the student a report (team-handbook, "Reports go to the student's inbox"): one line per piece (channel, hook) and the doc link.

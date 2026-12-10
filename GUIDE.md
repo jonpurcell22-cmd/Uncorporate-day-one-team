@@ -84,10 +84,27 @@ There's nothing to install or turn on here. Setup takes care of your profile, vo
 
 Everything lives in one Google Drive folder called My AI Team: your Business Profile and Wins Journal, the Prospects, Pipeline and Invoices sheets, and folders for Call Prep, Proposals, Clients, Content Drafts, Case Studies and Reports. You can open and edit anything there by hand. Your team reads the latest version before it changes anything.
 
+## Make your team your own
+
+Your team is yours to shape. You can change how any employee works and when it runs, as often as you like, and you can't break anything doing it.
+
+**Change how an employee works.** Say "change how my" and the employee's name, then what you want. For example: "change how my Content Writer works: shorter posts, and never open with a question," or "change how my Pipeline Manager works: ignore anyone from my old company." Your rule is saved in your Business Profile and starts with the next run.
+
+**Change when it runs.** Say "change my Call Prep Assistant's schedule to 4 PM" or "run my Content Writer on Mondays." Only the time changes.
+
+**Pause or let one go.** "pause my Outreach Specialist" turns it off until you say "resume my Outreach Specialist." "fire my" removes it. Your files stay either way.
+
+**Undo anything.** Say "what have I changed?" to see your rules, "remove my rule about [topic]" to drop one, or "reset my [employee]" to go back to how it worked out of the box.
+
+**Your changes survive every update.** They live in your Business Profile and your schedules, and your coach's updates never touch either. You get every improvement your coach makes and keep everything you've changed. If your Chief of Staff ever asks you to say "refresh my team," that's a one-time step to pass an update to your schedules; your times and rules stay as they are.
+
+The only thing you can't change is the safety rules: your team never sends anything to anyone but you, never shares your files, and never touches payments or passwords.
+
 ## Everyday commands
 
-- pause my [employee] / change my [employee]'s schedule
-- change my brief: [what you want more or less of]
+- change how my [employee] works: [what you want]
+- change my [employee]'s schedule / pause my [employee] / resume my [employee]
+- what have I changed?
 - update my profile: [what changed]
 - show my team (a visual chart of everyone on your team)
 - help desk
@@ -124,8 +141,11 @@ This version is built for Gmail, Google Calendar and Google Drive. Talk to your 
 **Why do I sometimes see two copies of a doc or sheet?**
 Your team updates a file by writing a fresh copy and moving the old one to the trash. If Google Drive kept the old one, delete it. Your team always uses the newest.
 
+**Will I break something if I change an employee?**
+No. Changes are saved as plain rules in your Business Profile, and you can undo any of them by asking. Updates from your coach never erase them.
+
 **Something it wrote is wrong or doesn't sound like me.**
-Tell it what to change, for example "change my Content Writer: shorter posts". It remembers your preference. For your voice, add two or three things you've written to your Business Profile.
+Tell it what to change, for example "change how my Content Writer works: shorter posts". It saves that as a rule and follows it from the next run on. For your voice, add two or three things you've written to your Business Profile.
 
 **Can it see my bank account or take payments?**
 No. Your team never takes payments, enters passwords or handles bank details. The Invoicing Assistant prepares invoices and reminders; you send them and collect payment your usual way.

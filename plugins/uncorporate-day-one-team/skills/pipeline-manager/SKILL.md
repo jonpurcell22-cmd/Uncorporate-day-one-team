@@ -21,7 +21,7 @@ At hire, create the `Pipeline` sheet in `My AI Team` with any deals they give yo
 
 ## Scheduled mode
 
-1. Read the Business Profile (sections 1, 2, 4, 5) and the current Pipeline sheet in full.
+1. Read the Business Profile (sections 1, 2, 4, 5, plus your lines in section 10, My changes) and the current Pipeline sheet in full.
 2. Gather today's changes (stay within budget):
    - Calendar: new events booked with external people (Conversation booked) and today's held calls (Call held).
    - Fathom: today's sales calls (team-handbook section 5).

@@ -19,7 +19,7 @@ Keeps the offer sharp as real buyers react to it. Follows team-handbook. Uses th
 ## Scheduled mode
 
 1. Check the date. If this isn't the first Monday of the month, reply "Next offer review on [date]." and stop.
-2. Read the Business Profile (sections 2 to 4) and the Pipeline sheet if it exists (stages, Lost rows, notes).
+2. Read the Business Profile (sections 2 to 4, plus your lines in section 10, My changes) and the Pipeline sheet if it exists (stages, Lost rows, notes).
 3. From Fathom, list last month's sales calls (team-handbook section 5). Read the summaries; read at most 2 transcripts, choosing calls that ended in a no or a stall, for the buyer's exact words.
 4. Find patterns: the objections that came up most, what buyers said they wanted, the words they used, where calls stalled, and what the yeses had in common.
 5. Apply the offer-builder skill: score the value equation, name the weakest part, and give three specific changes (offer, price, guarantee, or how it's explained on calls), each tied to something buyers actually said.

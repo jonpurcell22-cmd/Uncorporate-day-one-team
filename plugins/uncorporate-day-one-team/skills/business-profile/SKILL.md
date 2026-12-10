@@ -29,6 +29,8 @@ When the student tells you something that belongs in the profile:
 3. Add a line to the Change log: date and what changed.
 4. Tell the student in one sentence what changed.
 
+If the profile has no "My changes" section (profiles made before version 0.4.1), add it from `references/profile-template.md` just above the Change log the first time a change is saved.
+
 Never delete a section. Never store passwords, bank or card numbers, or government ID numbers, even if asked; say you can't keep those there.
 
 ## Which employee reads what
@@ -44,3 +46,4 @@ Never delete a section. Never store passwords, bank or card numbers, or governme
 | Case Study Writer | 2, 3, 6, 7 |
 | Voice Editor | 6 |
 | Brand Kit | 7 |
+| Every employee | 10, the lines for "All employees" and for itself |
