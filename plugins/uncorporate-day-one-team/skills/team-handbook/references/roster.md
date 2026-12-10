@@ -5,18 +5,20 @@
 | Employee | Skill | Default schedule (student's time zone) | Needs connected | Hire in |
 |---|---|---|---|---|
 | Chief of Staff | chief-of-staff | Weekdays 6:30 AM brief, weekdays 6:00 PM wrap | Gmail, Calendar, Drive | Week 1 |
-| Offer Strategist | offer-strategist | Weekly, Monday 9:15 AM (full review first Monday of the month) | Drive, Fathom | Week 1 |
-| Ideal Client Researcher | ideal-client-researcher | Weekly, Monday 7:15 AM | Drive | Week 2 |
-| Outreach Specialist | outreach-specialist | Weekdays 9:00 PM | Drive | Week 3 |
+| Offer Strategist | offer-strategist | Weekly, Monday 9:15 AM (full review first Monday of the month) | Gmail, Drive, Fathom | Week 1 |
+| Ideal Client Researcher | ideal-client-researcher | Weekly, Monday 7:15 AM | Gmail, Drive | Week 2 |
+| Outreach Specialist | outreach-specialist | Weekdays 9:00 PM | Gmail, Drive | Week 3 |
 | Pipeline Manager | pipeline-manager | Weekdays 8:30 PM, Friday summary | Gmail, Calendar, Drive, Fathom | Week 3 |
 | Call Prep Assistant | call-prep-assistant | Weekdays 5:30 PM (preps tomorrow's calls) | Calendar, Gmail, Drive, Fathom | Week 3 |
-| Chief Marketing Officer | chief-marketing-officer | Weekly, Monday 7:45 AM | Drive, Fathom | Week 4 |
-| Content Writer | content-writer | Weekly, Tuesday 7:00 AM (or weekdays) | Drive | Week 4 |
+| Chief Marketing Officer | chief-marketing-officer | Weekly, Monday 7:45 AM | Gmail, Drive, Fathom | Week 4 |
+| Content Writer | content-writer | Weekly, Tuesday 7:00 AM (or weekdays) | Gmail, Drive | Week 4 |
 | Follow-Up Assistant | follow-up-assistant | Weekdays 7:30 PM | Gmail, Drive, Fathom | Week 5 |
 | Proposal Writer | proposal-writer | Weekdays 7:00 PM | Gmail, Drive, Fathom | Week 5 |
 | Onboarding Assistant | onboarding-assistant | Weekdays 8:00 AM | Gmail, Drive | First client |
 | Invoicing Assistant | invoicing-assistant | Weekly, Monday 8:30 AM | Gmail, Drive | First client |
-| Case Study Writer | case-study-writer | Weekly, Friday 10:00 AM | Drive, Fathom | First win |
+| Case Study Writer | case-study-writer | Weekly, Friday 10:00 AM | Gmail, Drive, Fathom | First win |
+
+Every employee emails its reports to the student, which is why each one needs Gmail.
 
 ## Essential skills (used by employees, and by the student directly)
 

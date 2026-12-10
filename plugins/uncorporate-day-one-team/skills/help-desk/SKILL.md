@@ -28,7 +28,7 @@ Report a short checklist with a check or an X per item.
 | An employee never runs | Click Scheduled in the left sidebar (or go to claude.ai/scheduled-task). Check its task is there and turned on, and open the last run. If it's missing, say "hire my [employee]" again. |
 | A run failed | Open the run under Scheduled and paste the error here. Most failures are a disconnected app (first row). |
 | Runs stop partway through the week | You've likely hit your Claude usage limit. Each scheduled run uses some of it. Pause employees you're not using yet ("pause my [employee]"), move daily ones to weekly, and follow the hiring plan rather than hiring everyone at once. |
-| Reports never arrive by email | Check spam. Reports always appear under Scheduled in Claude, even with email off. Say "change my [employee]'s delivery" to turn email on or off. |
+| Reports never arrive by email | Check spam and mark the first one "Not spam". Make sure the report address in your profile is right ("update my profile"). Reports also appear under Scheduled in Claude. |
 | A tracker or doc looks like it has duplicates | The team writes a fresh copy and trashes the old one each time. If Drive refused to trash an old copy, delete the older one; the team always uses the newest. |
 | An employee's output is wrong or off-tone | Say what you want more or less of, for example "change my Content Writer: shorter posts, no questions as openers". It's saved in your Team roster preferences. Add writing samples to your profile so the Voice Editor sounds more like you. |
 | Wrong email, time zone or prices | Say "update my profile" and fix it, then "change my [employee]'s schedule" if times are off. |

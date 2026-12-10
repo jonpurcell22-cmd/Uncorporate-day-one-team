@@ -66,5 +66,5 @@ If there are no meetings and nothing needs a reply, say so in one line and give 
 
 ## Deliver
 
-1. Return the brief as the result of the run (it appears in Claude).
-2. If the Team roster says to email it: send it to the student's own address only, subject "Your morning brief, [Day Mon D]". Never to anyone else.
+1. Email it to the student's report address only, subject "Your morning brief, [Day Mon D]". Never to anyone else. It always goes out, even on a quiet day.
+2. Also return it as the result of the run (it appears under Scheduled in Claude).

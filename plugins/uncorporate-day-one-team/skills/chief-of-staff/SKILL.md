@@ -37,14 +37,14 @@ The Chief of Staff keeps the student's day organized so they can spend their tim
    - What time should your morning brief arrive? (suggest 6:30 AM in their time zone)
    - What time should your evening wrap run? (suggest 6:00 PM)
    - Weekdays only, or every day? (suggest weekdays)
-   - Do you also want the brief emailed to you? (suggest yes, to the address in your profile)
+   - Confirm the address your brief and evening wrap should be emailed to (the report address in your profile).
    Confirm the inbox setting from the profile: label only, or label and archive newsletters, receipts and notifications.
 4. Run a live morning brief now, following `references/morning-brief.md`, so they see exactly what they will get. Ask: "Anything you'd want more or less of?" Note changes in the Team roster row.
 5. Set up two scheduled tasks using the exact prompts in `references/scheduled-prompts.md`, filled in with their name, times and time zone:
    - "Chief of Staff: morning brief"
    - "Chief of Staff: evening wrap"
    If you have a tool for creating scheduled tasks, use it and confirm the schedule with the user. If scheduling happens through Claude proposing the task in chat, propose each one and ask them to click Schedule. If you cannot schedule from this chat, give the manual steps: click Scheduled in the left sidebar (or go to claude.ai/scheduled-task), click New task, choose set up manually, paste the prompt, pick the frequency and time, save.
-6. Update the Team roster in the Business Profile: Chief of Staff, Hired, the schedule, delivery (in Claude, plus email if chosen), today's date.
+6. Update the Team roster in the Business Profile: Chief of Staff, Hired, the schedule, delivery (email to their report address), today's date.
 7. Close with what happens next, in two lines: when the first scheduled brief arrives, and that they can say "pause my Chief of Staff" or "change my brief time" anytime.
 
 ## Log a win

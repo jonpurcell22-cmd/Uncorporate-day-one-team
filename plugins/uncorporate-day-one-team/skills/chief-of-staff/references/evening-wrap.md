@@ -52,4 +52,4 @@ WEEK IN REVIEW (Fridays)
 
 ## Deliver
 
-Return the wrap as the result of the run. Email it only if the Team roster says the student wants the evening wrap by email, and only to their own address.
+Email the wrap to the student's report address only, subject "Evening wrap, [Day Mon D]", and return it as the result of the run.

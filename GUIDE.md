@@ -4,7 +4,7 @@ Setup and user guide
 
 Your Day One Team is a set of AI employees that run parts of your new business on a schedule. Your Chief of Staff briefs you every morning, your Proposal Writer turns sales calls into proposals the same evening, and your Invoicing Assistant drafts your payment reminders. There are 13 employees in all, plus a set of essential skills they share.
 
-Two things are always true. Everything your team creates is saved in your own Google Drive, private to you. And nothing goes to a client, prospect or anyone else without you: emails are saved as drafts for you to review and send, and LinkedIn messages are written for you to send yourself.
+Three things are always true. Every employee emails its work to you, so there's nothing to go looking for: your morning brief, tomorrow's call preps, new proposals and the week's posts all land in your inbox. Everything is also saved in your own Google Drive, private to you. And nothing goes to a client, prospect or anyone else without you: emails to others are saved as drafts for you to review and send, and LinkedIn messages are written for you to send yourself.
 
 ## Before you start
 
@@ -49,12 +49,12 @@ To hire any employee, type "hire my" and its name, for example: hire my Proposal
 
 | Employee | What it does for you | When it works | Ask it anytime |
 |---|---|---|---|
-| Chief of Staff | Morning brief: your meetings, emails that need you (with replies drafted), who you're waiting on, today's focus. Evening: sorts your inbox. Friday: week in review. | Weekdays, morning and evening | brief me / sort my inbox / log a win: ... |
+| Chief of Staff | Morning brief in your inbox: your meetings, emails that need you (with replies drafted), who you're waiting on, today's focus. Evening: sorts your inbox. Friday: week in review. | Weekdays, morning and evening | brief me / sort my inbox / log a win: ... |
 | Offer Strategist | Helps you build your offer, then once a month reads your sales calls and tells you why people said yes or no and what to change. | First Monday of the month | review my offer / help me price this |
 | Ideal Client Researcher | Sharpens who you sell to, then adds a batch of named companies and buyers who fit to your Prospects sheet, each with a source. | Mondays | find me prospects in ... |
 | Outreach Specialist | Finds a real reason to reach out to each prospect and writes a LinkedIn connection request and first message in your voice for you to send. | Weekday nights | draft a connection request to ... / edit this message |
 | Pipeline Manager | Keeps your Pipeline sheet current from your calendar, calls and email, and tells you who to chase. | Weekday nights, Friday summary | where do my deals stand / mark ... as won |
-| Call Prep Assistant | Researches everyone on tomorrow's calls and saves a one-page prep with talking points and a goal. | Weekday afternoons | prep me for my call with ... |
+| Call Prep Assistant | Researches everyone on tomorrow's calls and emails you a one-page prep for each, with talking points and a goal. | Weekday afternoons | prep me for my call with ... |
 | Chief Marketing Officer | Reviews last week and what buyers said on calls, then plans this week's content and suggests one new growth idea. | Mondays | what should I post this week |
 | Content Writer | Writes LinkedIn posts, Instagram Reels and carousels, newsletters and Facebook posts in your voice. Asks which channel each time you ask directly. | Tuesdays (or daily) | write a post / write a Reel script / write my newsletter |
 | Follow-Up Assistant | Drafts a recap email with next steps after every external call, and a nudge for anyone who's gone quiet. | Weekday evenings | draft a follow-up to ... / who's gone quiet |
@@ -95,7 +95,7 @@ Everything lives in one Google Drive folder called My AI Team: your Business Pro
 ## FAQ and troubleshooting
 
 **Will my team send emails or post for me?**
-No. Emails are saved as Gmail drafts, LinkedIn messages go into your Prospects sheet, and posts go into Content Drafts. You review and send everything yourself. The only email your team sends is a report to your own address, and only if you ask for it.
+No. Emails to anyone else are saved as Gmail drafts, LinkedIn messages go into your Prospects sheet, and posts go into Content Drafts. You review and send everything yourself. The only emails your team sends are its reports, and those go only to you.
 
 **Who can see my information?**
 You. Your profile, trackers and drafts live in your own Google Drive. Your coach can't see them unless you share them.
@@ -105,6 +105,9 @@ Automatically. When your coach improves an employee, the new version reaches you
 
 **My Claude usage runs out.**
 Every scheduled run uses some of your usage. Hire employees as the plan above suggests, pause the ones you're not using yet (say "pause my" and its name), and move daily employees to weekly. If you're using the whole team every day, a higher Claude plan may be worth it.
+
+**Where do my reports show up?**
+In your email. Each employee sends its report to the address in your Business Profile, with a subject that starts with its name, like "Call Prep: 2 calls tomorrow". If the first one lands in spam, mark it "Not spam". You can also see every run under Scheduled in Claude.
 
 **An employee didn't run, or a report never came.**
 Say "help desk". It tests your connections and schedules and walks you through the fix. You can also click Scheduled in Claude's left sidebar to see every run and its result.
