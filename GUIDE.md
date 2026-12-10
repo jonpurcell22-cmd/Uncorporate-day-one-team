@@ -77,7 +77,7 @@ There's nothing to install or turn on here. Setup takes care of your profile, vo
 | Outreach Rules | Writes and reviews outreach messages | is this too salesy? |
 | Proposal Builder | Builds a proposal from a call or notes | build a proposal for ... |
 | Researcher | Researches a person or company, with sources | research ... |
-| Team Handbook | Shows your team and who to hire next | show my team |
+| Team Handbook | Shows your team as a visual chart: who's hired, who's paused, who to hire next | show my team |
 | Help Desk | Tests your setup and fixes problems | help desk |
 
 ## Where your team keeps things
@@ -89,7 +89,7 @@ Everything lives in one Google Drive folder called My AI Team: your Business Pro
 - pause my [employee] / change my [employee]'s schedule
 - change my brief: [what you want more or less of]
 - update my profile: [what changed]
-- show my team
+- show my team (a visual chart of everyone on your team)
 - help desk
 
 ## FAQ and troubleshooting

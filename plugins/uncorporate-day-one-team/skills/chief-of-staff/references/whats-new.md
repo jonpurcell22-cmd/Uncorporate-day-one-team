@@ -2,6 +2,10 @@
 
 The newest version is always first. The Chief of Staff reads the top entry and, the first time it sees a new version, adds one line about it to the top of your brief.
 
+## 0.3.2
+
+Say "show my team" to see your whole team as a visual chart: who's hired, who's paused, and who to hire next, in your brand colors.
+
 ## 0.3.1
 
 Setup now sets your brand too, so proposals, invoices and posts look like your business from day one. Already set up? Say "set up my brand" to add yours.

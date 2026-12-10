@@ -30,7 +30,7 @@
 | outreach-rules | Rules for LinkedIn and email outreach | edit this message |
 | proposal-builder | Proposal structure and template | build a proposal for ... |
 | researcher | Researches a person or company with sources | research [name or company] |
-| team-handbook | Shared rules, hiring, team overview | show my team |
+| team-handbook | Shared rules, hiring, and a visual chart of your team | show my team |
 | help-desk | Tests the setup and fixes problems | help desk |
 
 ## Why the times are staggered

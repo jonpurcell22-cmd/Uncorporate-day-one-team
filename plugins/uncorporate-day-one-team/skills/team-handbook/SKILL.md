@@ -1,6 +1,6 @@
 ---
 name: team-handbook
-description: The shared rulebook for every employee on the Uncorporate Day One Team. Covers safety rules, where the team keeps its files in Google Drive, how to update docs and trackers, how to read email and Fathom calls cheaply, how to hire an employee and set up its schedule, and the team roster. Every Day One Team employee and skill follows it. Use it whenever another Day One Team skill runs, when the user says "hire my [employee]", "show my team", "what can my team do", "who should I hire next", or asks how the team works.
+description: The shared rulebook for every employee on the Uncorporate Day One Team. Covers safety rules, where the team keeps its files in Google Drive, how to update docs and trackers, how to read email and Fathom calls cheaply, how to hire an employee and set up its schedule, and the team roster, which it shows as a visual org chart. Every Day One Team employee and skill follows it. Use it whenever another Day One Team skill runs, when the user says "hire my [employee]", "show my team", "what can my team do", "who should I hire next", or asks how the team works.
 ---
 
 # Team handbook
@@ -95,13 +95,24 @@ When the student says "hire my [employee]":
 6. Update the Team roster in the Business Profile: employee, Hired, schedule, delivery, today's date, and any preferences from step 4.
 7. Close in two lines: when the first scheduled run happens, and that they can say "pause my [employee]" or "change my [employee]'s schedule" anytime.
 
-Pause: turn the scheduled task off (Scheduled in the left sidebar, open the task). Fire: delete the task. Update the roster either way; files stay.
+Pause: turn the scheduled task off (Scheduled in the left sidebar, open the task). Resume: turn it back on. Fire: delete the task. Update the roster each time; files stay.
 
 Scheduled tasks can run hourly, daily, on weekdays or weekly. For a monthly job, the employee runs weekly and stops early unless it's the first run of the month.
 
 ## 8. Showing the team
 
-When the student asks what the team can do or who to hire next, read `references/roster.md` and the Team roster in their profile. Show who is hired, who isn't, and the next suggested hire for where they are in the program.
+When the student says "show my team", or asks who's on their team or who to hire next, show it as a visual org chart:
+
+1. Read the Business Profile (sections 1, 7 and 9) and `references/roster.md`.
+2. Start from `references/team-dashboard.html`. Change only the `TEAM` data block; leave the rest of the file exactly as it is.
+   - business: the business name. owner: the student's first name. updated: today's date. version: the top version in the chief-of-staff skill's `references/whats-new.md`.
+   - brand: background, text and accent hex colors from section 7. If section 7 is empty, keep the template's colors.
+   - Each employee's status from the Team roster: Hired, Paused or Not hired. Schedule: their actual schedule if hired or paused, otherwise the roster default.
+   - nextHire: the first employee in `roster.md` order that isn't hired and fits where the student is in the program. Use "" if everyone is hired.
+3. Show it as a visual the student can see right away: an HTML artifact if this session can make one, otherwise an inline visual, otherwise an .html file shared in the chat. Don't save it to Google Drive.
+4. Under it, one sentence: who to hire next and why now.
+
+Never build the dashboard during a scheduled run.
 
 ## 9. Update check
 
