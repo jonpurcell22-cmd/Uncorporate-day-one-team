@@ -4,7 +4,7 @@
 
 | Employee | Skill | Default schedule (student's time zone) | Needs connected | Hire in |
 |---|---|---|---|---|
-| Chief of Staff | chief-of-staff | Weekdays 6:30 AM brief, weekdays 6:00 PM wrap | Gmail, Calendar, Drive | Week 1 |
+| Chief of Staff | chief-of-staff | Weekdays 6:30 AM (week in review on Fridays) | Gmail, Calendar, Drive | Week 1 |
 | Offer Strategist | offer-strategist | Weekly, Monday 9:15 AM (full review first Monday of the month) | Gmail, Drive, Fathom | Week 1 |
 | Ideal Client Researcher | ideal-client-researcher | Weekly, Monday 7:15 AM | Gmail, Drive | Week 2 |
 | Outreach Specialist | outreach-specialist | Weekdays 9:00 PM | Gmail, Drive | Week 3 |

@@ -30,6 +30,16 @@ Read the top entry of `whats-new.md` (in this folder) and compare its version wi
 - Same version: say nothing about updates.
 - Different or missing: put one line at the very top of the brief, starting "NEW FROM YOUR COACH:", summarizing that entry in a sentence. Then update the "Team version" line in the profile to the new version (business-profile update steps), so the note appears only once.
 
+## Fridays: week in review
+
+On Fridays only, also count and list, from this week's calendar and sent mail only:
+
+- Conversations with external people (meetings with at least one attendee outside their own domain).
+- New people they met for the first time.
+- Anything sent that looks like a proposal, agreement or invoice (by subject or attachment name).
+
+Compare the conversations count with the 90-day goal in the profile if there is one, and say "based on your calendar". Then append to the `Wins Journal` (business-profile update steps): "Week of [Monday date]: [conversations] conversations, [new people] new people, [proposals or agreements sent]. [Any win the student logged this week.]" Only facts you found.
+
 ## Draft replies
 
 For up to 3 emails in "Needs a reply", write a short reply in the student's voice (voice-editor, `dm` mode) and save it as a Gmail draft in the same thread. Never send. If a reply needs a fact you don't have (a date, a price, a yes or no), write the draft with a bracketed blank, like [your available times], and say so in the brief.
@@ -56,6 +66,9 @@ WAITING ON
 FOCUS TODAY
 1. [one action tied to a 90-day goal or the one thing that matters this month]
 2. [optional second action]
+
+WEEK IN REVIEW (Fridays only)
+[conversations] conversations, [new people] new people, [proposals sent]. Logged to your Wins Journal.
 
 [one line about anything that failed to load, only if something did]
 ```

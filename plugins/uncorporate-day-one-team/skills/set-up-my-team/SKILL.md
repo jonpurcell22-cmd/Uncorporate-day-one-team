@@ -15,6 +15,16 @@ You are setting up a new Uncorporate student's AI team. The student is an experi
 - Tell them once, early: everything is saved in their own Google Drive and stays private to them.
 - No em dashes.
 
+## Already have a profile?
+
+Before Step 1, search `My AI Team` for a `Business Profile`. If one exists and sections 1 to 3 are filled in (for example, the student set up before, or their coach prepared it), skip the interview:
+
+1. Say: "Your Business Profile is already set up, so I'll skip the questions." Show the Step 4 summary and ask: "Anything out of date?" Fix it with the business-profile skill.
+2. Run Step 2 (connections).
+3. Run Step 6 only if section 6 has no voice notes yet, and Step 7 only if section 7 has no colors yet.
+4. If the profile has no section 10 (My changes), add it (business-profile skill). Make sure a `Wins Journal` exists.
+5. Go to Step 8.
+
 ## Step 1: Welcome
 
 One short message: "In about 15 minutes I'll build your Business Profile, the one document every employee on your team reads before it works, learn how you write, and set your brand. Then you'll meet your team and hire your first employee, your Chief of Staff."
@@ -38,11 +48,11 @@ Fill the business-profile template (`references/profile-template.md` in the busi
 5. Key people: clients, warm prospects, referral partners.
 6. Voice: three writing samples and words they never use.
 7. Brand: handled in Step 7 below.
-8. Inbox rules: recommend "label only" for the first week.
+8. Inbox rules: who is always important, and anything the brief should ignore (for example, mail for another business).
 
 ## Step 4: Confirm
 
-Show a short summary: offer in one sentence, who they sell to, 90-day goal, number of key people, inbox setting. Ask: "Anything wrong or missing?" Fix it.
+Show a short summary: offer in one sentence, who they sell to, 90-day goal, number of key people. Ask: "Anything wrong or missing?" Fix it.
 
 ## Step 5: Save to Google Drive
 

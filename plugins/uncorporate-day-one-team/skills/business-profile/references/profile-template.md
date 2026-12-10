@@ -69,9 +69,7 @@ List anyone whose email or meeting should always get attention.
 ## 8. Inbox rules
 
 - Always important (senders or domains):
-- Safe to label and archive (newsletters, receipts, notifications): yes / no
-- Never touch (senders, labels):
-- Label folder name: AI Team
+- Ignore completely (senders, domains or topics the team should leave out of your brief):
 
 ## 9. Team roster
 

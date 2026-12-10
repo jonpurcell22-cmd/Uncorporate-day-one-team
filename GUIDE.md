@@ -49,7 +49,7 @@ To hire any employee, type "hire my" and its name, for example: hire my Proposal
 
 | Employee | What it does for you | When it works | Ask it anytime |
 |---|---|---|---|
-| Chief of Staff | Morning brief in your inbox: your meetings, emails that need you (with replies drafted), who you're waiting on, today's focus. Evening: sorts your inbox. Friday: week in review. | Weekdays, morning and evening | brief me / sort my inbox / log a win: ... |
+| Chief of Staff | Morning brief in your inbox: your meetings, emails that need you (with replies drafted), who you're waiting on, today's focus. Fridays add a week in review. | Weekday mornings | brief me / log a win: ... |
 | Offer Strategist | Helps you build your offer, then once a month reads your sales calls and tells you why people said yes or no and what to change. | First Monday of the month | review my offer / help me price this |
 | Ideal Client Researcher | Sharpens who you sell to, then adds a batch of named companies and buyers who fit to your Prospects sheet, each with a source. | Mondays | find me prospects in ... |
 | Outreach Specialist | Finds a real reason to reach out to each prospect and writes a LinkedIn connection request and first message in your voice for you to send. | Weekday nights | draft a connection request to ... / edit this message |
