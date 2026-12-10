@@ -11,8 +11,8 @@
     {
       "name": "uncorporate-day-one-team",
       "source": "./plugins/uncorporate-day-one-team",
-      "description": "AI employees that run parts of your new business on a schedule. Starts with your Chief of Staff, plus the Business Profile, Voice Editor, setup and Help Desk skills.",
-      "version": "0.2.0",
+      "description": "13 AI employees that run parts of your new business on a schedule, plus the essential skills they share.",
+      "version": "0.3.0",
       "author": {
         "name": "Jon Purcell, Uncorporate"
       },

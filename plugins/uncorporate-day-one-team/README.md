@@ -1,49 +1,26 @@
-# Uncorporate Day One Team (pilot, v0.2.0)
+# Uncorporate Day One Team (v0.3.0)
 
-AI employees that run parts of your new business on a schedule. Each employee is a set of skills plus a schedule, so it works without being asked. Employees draft and report. They never send anything to clients or prospects for you.
+Thirteen AI employees that run parts of your new business on a schedule, plus the essential skills they share. Employees draft and report; they never send anything to clients or prospects for you.
 
-## What's in this release
+The full setup and user guide is in the repository: GUIDE.md, and a branded PDF in docs/.
 
-Employees (run on a schedule)
-- Chief of Staff: a morning brief of your meetings, emails that need a reply (with drafts waiting in Gmail), people you're waiting on, and today's focus. An evening wrap that sorts your inbox. A Friday week in review saved to your Wins Journal.
+## Install
 
-Essential skills (shared by every employee, and yours to use directly)
-- Set up my team: a 15-minute interview that builds your Business Profile.
-- Business Profile: the one Google Doc every employee reads before it works.
-- Voice Editor: makes anything sound like you wrote it, not AI.
-- Help Desk: tests your setup and walks you through fixes.
+1. In Claude, Settings, Capabilities: turn on "Code execution and file creation".
+2. Customize (or Plugins) in the left sidebar, then Plugins, Add, Add marketplace.
+3. Paste: jonpurcell22-cmd/uncorporate-day-one-team
+4. Turn on Sync automatically, then add Uncorporate Day One Team.
+5. In Customize, Connectors: connect Gmail, Google Calendar, Google Drive and Fathom.
+6. Start a chat and type: set up my team
 
-Coming next: Proposal Writer, Call Prep Assistant, Outreach Specialist, Chief Marketing Officer, Content Writer, Brand Kit, Onboarding Assistant, Offer Strategist.
+## Employees
 
-## What you need
+Chief of Staff, Offer Strategist, Ideal Client Researcher, Outreach Specialist, Pipeline Manager, Call Prep Assistant, Chief Marketing Officer, Content Writer, Follow-Up Assistant, Proposal Writer, Onboarding Assistant, Invoicing Assistant, Case Study Writer. Hire any of them by typing "hire my" and the name.
 
-- A paid Claude plan (Pro or higher). Scheduled tasks need one.
-- Google Workspace or Gmail, Google Calendar and Google Drive.
-- In Claude: Settings, then Capabilities, with "Code execution and file creation" turned on.
+## Essential skills
 
-## Install (about 5 minutes)
-
-1. In Claude (claude.ai or the desktop app), open Customize in the left sidebar (it may say Plugins instead), then Plugins, then Add, then Add marketplace.
-2. Paste this address and confirm: jonpurcell22-cmd/uncorporate-day-one-team
-3. Turn on Sync automatically if you see it, then add Uncorporate Day One Team. Updates from your coach now arrive on their own.
-4. In Customize, open Connectors and connect Gmail, Google Calendar and Google Drive with your business Google account.
-4. Start a new chat and type: set up my team
-5. When setup finishes, type: hire my Chief of Staff
-
-## Everyday commands
-
-- brief me
-- sort my inbox
-- log a win: [what happened]
-- make this sound like me: [paste text]
-- update my profile: [what changed]
-- change my brief time / pause my Chief of Staff
-- help desk
-
-## Your data
-
-Your Business Profile and Wins Journal live in your own Google Drive, in a folder called My AI Team. Nothing is shared with your coach unless you share it.
+set-up-my-team, business-profile, voice-editor, brand-kit, offer-builder, outreach-rules, proposal-builder, researcher, team-handbook, help-desk.
 
 ## Support
 
-Say "help desk" in Claude first. If it can't fix the problem, it writes a message you can send to jon@getuncorporate.com.
+Say "help desk" in Claude. If it can't fix the problem, it writes a message for you to send to jon@getuncorporate.com.

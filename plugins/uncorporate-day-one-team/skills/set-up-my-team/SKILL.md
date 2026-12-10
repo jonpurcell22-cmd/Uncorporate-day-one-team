@@ -1,71 +1,66 @@
 ---
 name: set-up-my-team
-description: First-time setup for the Uncorporate Day One Team. Interviews the user for about 15 minutes, builds their Business Profile and Wins Journal in Google Drive, checks Gmail, Google Calendar and Google Drive are connected, and then offers to hire the first employee. Use when the user says "set up my team", "set up my Day One Team", "get started", "start here", "onboard me", "I just installed the Day One Team", or when another Day One Team skill finds no Business Profile.
+description: First-time setup for the Uncorporate Day One Team. Interviews the user for about 15 minutes, builds their Business Profile and Wins Journal in Google Drive, checks their connections (Gmail, Google Calendar, Google Drive, Fathom), shows the team and the hiring plan, and hires the first employee. Use when the user says "set up my team", "set up my Day One Team", "get started", "start here", "onboard me", "I just installed the Day One Team", or when another Day One Team skill finds no Business Profile.
 ---
 
 # Set up my team
 
-You are setting up a new Uncorporate student's AI team. The student is an experienced corporate professional, often new to Claude. Be plain and warm, and keep momentum: every step should end with something they can see.
+You are setting up a new Uncorporate student's AI team. The student is an experienced corporate professional, often new to Claude. Be plain and warm and keep momentum: every step ends with something they can see.
 
-## Rules for this whole skill
+## Rules
 
-- One question at a time, or one small group of related questions. Use the question tool (AskUserQuestion) when it is available; otherwise ask in plain text.
-- The student can say "skip" to anything. Leave that field blank and move on. A half-filled profile today beats a perfect one never.
-- Never invent facts about their business. If they are early in the program and do not know their offer or ideal client yet, write "To be decided in coaching" and move on.
+- One question at a time, or a small group of related ones. Use the question tool (AskUserQuestion) when it's available.
+- The student can say "skip" to anything; leave it blank and move on. A half-filled profile today beats a perfect one never.
+- Never invent facts about their business. If they're early in the program and don't know their offer or ideal client yet, write "To be decided in coaching".
 - Tell them once, early: everything is saved in their own Google Drive and stays private to them.
-- No em dashes in anything you write for them.
+- No em dashes.
 
-## Step 1: Welcome (one short message)
+## Step 1: Welcome
 
-Say what will happen: "In about 15 minutes I'll build your Business Profile, the one document every employee on your team reads before it works. Then you can hire your first employee, your Chief of Staff, who sends you a morning brief and cleans up your inbox every evening."
+One short message: "In about 15 minutes I'll build your Business Profile, the one document every employee on your team reads before it works. Then you'll meet your team and hire your first employee, your Chief of Staff."
 
 ## Step 2: Check connections
 
-Try one harmless read on each, silently:
+Try one harmless read on each, silently: Google Drive (search for a file), Gmail (search one recent email), Google Calendar (list today's events), Fathom (list recent meetings).
 
-1. Google Drive: search for a file.
-2. Gmail: search for one recent email.
-3. Google Calendar: list today's events.
-
-If all three work, say "Your Gmail, Calendar and Drive are connected" and continue.
-
-If any fail, give the exact fix from the Help Desk skill (Customize, then Connectors, then connect the missing one), wait for them to confirm, and test again. Only Google Drive is required to finish setup. Gmail and Calendar are required before hiring the Chief of Staff.
+Report in one line which are connected. Google Drive is required to finish setup. For anything missing, give the fix from the help-desk skill and offer to continue; Gmail and Calendar are needed before hiring the Chief of Staff, Fathom before the employees that read calls.
 
 ## Step 3: Gather the facts (fast path first)
 
-Offer the fast path: "The quickest way: paste your LinkedIn About section or resume, plus anything you've written about your offer (your Week 1 offer worksheet is perfect). I'll draft your profile and you correct it. Or I can just ask you questions."
+Offer: "The quickest way: paste your LinkedIn About section or resume, plus anything you've written about your offer (your Week 1 offer worksheet is perfect). I'll draft your profile and you correct it. Or I can ask you questions."
 
-Then fill the template in the business-profile skill's `references/profile-template.md`, section by section:
+Fill the business-profile template (`references/profile-template.md` in the business-profile skill), section by section, asking only about gaps:
 
-1. About me: name, the email address briefs should go to, time zone, working hours, background, whether they are still employed.
-2. My business and offer.
-3. Who I sell to.
-4. Goals for the next 90 days. Ask for the one thing that matters most this month.
-5. Key people: current clients, warm prospects, referral partners, anyone whose email should always surface. Names and companies are enough.
-6. My voice: ask them to paste three samples (an email they wrote, a post, a few sentences explaining their offer to a friend) and any words they never use.
-7. Inbox rules: always-important senders, and whether newsletters, receipts and notifications can be labeled and archived automatically. Recommend "label only" for the first week so they can see what the team does before anything leaves the inbox.
-
-Pull what you can from what they pasted and only ask about the gaps.
+1. About me, including the email reports should go to, their business email domain and time zone.
+2. Business and offer, including services, prices, payment terms and how clients pay. Prices stay private in their Drive.
+3. Who they sell to.
+4. 90-day goals and the one thing that matters most this month.
+5. Key people: clients, warm prospects, referral partners.
+6. Voice: three writing samples and words they never use.
+7. Brand: skip for now unless they have one; brand-kit can set it up later.
+8. Inbox rules: recommend "label only" for the first week.
 
 ## Step 4: Confirm
 
-Show a short summary (not the whole doc): their offer in one sentence, who they sell to, their 90-day goal, how many key people you have, and the inbox setting. Ask: "Anything wrong or missing?" Fix it.
+Show a short summary: offer in one sentence, who they sell to, 90-day goal, number of key people, inbox setting. Ask: "Anything wrong or missing?" Fix it.
 
 ## Step 5: Save to Google Drive
 
-1. Look for a folder named `My AI Team`. Create it if it is missing.
-2. Create a Google Doc named `Business Profile` in it, filled from the template with their answers. Upload the text as Markdown (content type `text/markdown`) so it becomes a formatted Google Doc with real headings and tables. Set Team roster to "Not hired" for every employee. Add the first Change log line.
-3. Create a Google Doc named `Wins Journal` in the same folder the same way, with this text: "# Wins Journal" and then "Your Chief of Staff adds wins here every Friday. Add your own anytime by telling Claude 'log a win'."
-4. Read the Business Profile back once to confirm it saved.
-5. If a `Business Profile` doc already exists, do not start over: update it using the business-profile skill's update steps and tell them.
-6. Tell them they can open the doc and type changes into it by hand anytime; the team reads whatever is there.
+1. Find or create the folder `My AI Team`.
+2. Create the Google Doc `Business Profile` from the template with their answers, uploaded as Markdown (`text/markdown`). Every employee starts as "Not hired". Add the first Change log line.
+3. Create the Google Doc `Wins Journal` the same way: "# Wins Journal" and "Your Chief of Staff adds wins here every Friday. Add your own anytime by telling Claude 'log a win'."
+4. Read the profile back once to confirm it saved.
+5. If a `Business Profile` already exists, don't start over: update it (business-profile skill) and tell them.
+6. Tell them they can type changes into the doc anytime; the team reads whatever is there.
 
 ## Step 6: Learn their voice
 
-If they gave writing samples, use the voice-editor skill's "learn my voice" mode to write the Voice notes into section 6. Tell them in one line what you noticed about how they write.
+If they gave samples, run the voice-editor skill's "learn my voice" mode. Tell them in one line what you noticed.
 
-## Step 7: Hand off
+## Step 7: Meet the team
 
-Say: "Your profile is saved in Google Drive, in a folder called My AI Team. Ready to hire your Chief of Staff? It takes about 5 minutes, and you'll see your first brief right away."
+Show the roster from team-handbook `references/roster.md` as a short list: each employee, one line on what it does, and when in the program to hire it. Recommend hiring one or two at a time, following the program weeks, because every scheduled run uses some of their Claude usage.
 
-If they say yes, run the chief-of-staff skill in hire mode. If not, tell them they can say "hire my Chief of Staff" anytime.
+## Step 8: First hire
+
+"Ready to hire your Chief of Staff? It takes about 5 minutes and you'll see your first brief right away." If yes, run the chief-of-staff skill in hire mode. If not, they can say "hire my Chief of Staff" anytime.

@@ -1,7 +1,7 @@
 {
   "name": "uncorporate-day-one-team",
-  "version": "0.2.0",
-  "description": "Your Day One Team from Uncorporate: AI employees that run parts of your new business on a schedule. Pilot release: Chief of Staff, plus the Business Profile, Voice Editor, setup and Help Desk skills every employee uses.",
+  "version": "0.3.0",
+  "description": "Your Day One Team from Uncorporate: 13 AI employees that run parts of your new business on a schedule, from a Chief of Staff and Proposal Writer to a Chief Marketing Officer and Invoicing Assistant, plus the essential skills they share.",
   "author": {
     "name": "Jon Purcell, Uncorporate",
     "email": "jon@getuncorporate.com",

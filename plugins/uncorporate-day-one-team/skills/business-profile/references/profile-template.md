@@ -3,14 +3,15 @@
 Owner: [name]
 Last updated: [date]
 
-This doc is read by your Day One Team before every job. Keep it current. Say "update my profile" in Claude anytime.
+This doc is read by your Day One Team before every job. Keep it current. Say "update my profile" in Claude anytime, or type changes straight into this doc.
 
 ## 1. About me
 
 - Name:
-- Email the team should send briefs to:
+- Email the team should send reports to:
+- Business email domain (so the team can tell your meetings from external ones):
 - Time zone:
-- Working hours (when you want briefs and when not to be bothered):
+- Working hours:
 - Background in two or three sentences (years in corporate, industries, roles):
 - Still employed? (yes / no / leaving on [date]). If yes, note anything your employment agreement limits.
 
@@ -20,8 +21,11 @@ This doc is read by your Day One Team before every job. Keep it current. Say "up
 - What I sell, in one plain sentence:
 - The result a client gets:
 - How it's delivered (project, retainer, fractional days, workshop):
-- Price or price range (private, for the team's reference only):
-- What makes me different (one or two real reasons, not slogans):
+- Services and prices (private, for proposals and invoices only):
+- Payment terms (for example: 50% upfront, net 15):
+- How clients pay (Stripe link, bank transfer, invoice tool):
+- Guarantee, if any:
+- What makes me different (one or two real reasons):
 
 ## 3. Who I sell to
 
@@ -36,7 +40,7 @@ This doc is read by your Day One Team before every job. Keep it current. Say "up
 
 - Number of client conversations I want:
 - Number of clients I want signed:
-- Other goals (launch site, publish weekly, finish LLC):
+- Other goals:
 - The one thing that matters most this month:
 
 ## 5. Key people
@@ -48,27 +52,47 @@ List anyone whose email or meeting should always get attention.
 
 ## 6. My voice
 
-- Three samples of my writing (paste an email I sent, a LinkedIn post, and how I'd explain my offer to a friend):
+- Three samples of my writing (an email I sent, a LinkedIn post, how I'd explain my offer to a friend):
 - Words and phrases I use a lot:
 - Words I never use:
-- Tone in one line (for example: direct, warm, a little dry):
-- Voice notes (written by the Voice Editor after it studies the samples):
+- Tone in one line:
+- Voice notes (written by the Voice Editor):
 
-## 7. Inbox rules
+## 7. My brand
+
+- Brand colors (hex codes):
+- Fonts:
+- Logo (link to the file in Drive):
+- Look in one line (for example: clean, dark, bold accent):
+- Content channels I use (LinkedIn, Instagram, email newsletter, Facebook):
+
+## 8. Inbox rules
 
 - Always important (senders or domains):
 - Safe to label and archive (newsletters, receipts, notifications): yes / no
 - Never touch (senders, labels):
 - Label folder name: AI Team
 
-## 8. Team roster
+## 9. Team roster
 
-| Employee | Status | Schedule | Delivery | Hired on |
-|---|---|---|---|---|
-| Chief of Staff | Not hired | | | |
+| Employee | Status | Schedule | Delivery | Hired on | Preferences |
+|---|---|---|---|---|---|
+| Chief of Staff | Not hired | | | | |
+| Offer Strategist | Not hired | | | | |
+| Ideal Client Researcher | Not hired | | | | |
+| Outreach Specialist | Not hired | | | | |
+| Pipeline Manager | Not hired | | | | |
+| Call Prep Assistant | Not hired | | | | |
+| Chief Marketing Officer | Not hired | | | | |
+| Content Writer | Not hired | | | | |
+| Follow-Up Assistant | Not hired | | | | |
+| Proposal Writer | Not hired | | | | |
+| Onboarding Assistant | Not hired | | | | |
+| Invoicing Assistant | Not hired | | | | |
+| Case Study Writer | Not hired | | | | |
 
 Team version: [set by the Chief of Staff]
 
-## 9. Change log
+## 10. Change log
 
 - [date]: Profile created.
